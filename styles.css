@@ -1,0 +1,17 @@
+html{
+    background-color: rgba(94, 207, 255, 0.723);
+}
+
+#ciudad{
+    border-radius: 5px;
+}
+
+#btnClima{
+    border-radius: 5px;
+}
+
+
+#estado{
+    font-size: medium;
+    color: rgba(0, 0, 0, 0.755);
+}
